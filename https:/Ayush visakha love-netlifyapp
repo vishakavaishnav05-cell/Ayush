@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Surprise for Ayush</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>For My Love, Ayush ❤️</h1>
+            <p>Welcome to a little surprise, just for you!</p>
+        </div>
+
+        <div class="content">
+            <p class="love-letter">
+                Hey Ayush,  
+                I know we’re far apart, but no distance can change how much you mean to me.  
+                Every moment spent with you, even in my thoughts, feels special. I love you more than words can say!  
+                Here’s a little surprise for you—just because you’re amazing. 💖
+            </p>
+
+            <button class="surprise-btn" onclick="showSurprise()">Click for a surprise</button>
+            <div id="surprise" class="surprise">
+                <p>✨ Surprise! ✨</p>
+                <img src="https://placekitten.com/300/200" alt="Cute kitten" class="surprise-img">
+                <p>Can’t wait to see you soon. I love you! 💕</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>Made with love by Visakha</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
